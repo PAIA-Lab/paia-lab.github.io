@@ -38,11 +38,11 @@ h1, h2, h3, .display-4, .section-title {
 }
 
 a {
-    color: #a94f2d;
+    color: #b35530;
 }
 
 a:hover {
-    color: #7a3a20;
+    color: #824027;
     text-decoration: underline;
 }
 
@@ -99,12 +99,12 @@ a:hover {
 
 .more-link {
     font-weight: 600;
-    color: #a94f2d;
+    color: #b35530;
     white-space: nowrap;
 }
 
 .more-link:hover {
-    color: #7a3a20;
+    color: #824027;
 }
 
 /* Home hero */
@@ -309,7 +309,7 @@ a:hover {
 }
 
 .topic-card h3 a:hover {
-    color: #a94f2d;
+    color: #b35530;
 }
 
 .topic-card p {
