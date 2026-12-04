@@ -38,11 +38,12 @@ h1, h2, h3, .display-4, .section-title {
 }
 
 a {
-    color: #1d4f86;
+    color: #a94f2d;
 }
 
 a:hover {
-    color: var(--orange);
+    color: #7a3a20;
+    text-decoration: underline;
 }
 
 .page {
@@ -98,12 +99,12 @@ a:hover {
 
 .more-link {
     font-weight: 600;
-    color: #1d4f86;
+    color: #a94f2d;
     white-space: nowrap;
 }
 
 .more-link:hover {
-    color: var(--navy);
+    color: #7a3a20;
 }
 
 /* Home hero */
@@ -308,7 +309,7 @@ a:hover {
 }
 
 .topic-card h3 a:hover {
-    color: #1d4f86;
+    color: #a94f2d;
 }
 
 .topic-card p {
@@ -821,7 +822,7 @@ a:hover {
 }
 
 .project-thumb {
-    flex: 0 0 360px;
+    flex: 0 0 440px;
 }
 
 .project-body {
